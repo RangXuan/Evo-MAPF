@@ -1,0 +1,3 @@
+{
+  "install": "uv sync --frozen && if [ ! -f LC-MAPF/lacam/liblacam.so ] || [ ! -f scripts/benchmark/.deps/liblacam.so ] || [ ! -f scripts/benchmark/.deps/grid_config_generator.py ]; then bash scripts/build_lacam.sh; fi && npm --prefix project-page ci --no-audit --no-fund"
+}
